@@ -1,0 +1,3892 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns", "http://www.w3.org/2000/01/rdf-schema", "https://schema.org", "http://www.w3.org/2001/XMLSchema", "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC" ],
+    "title" : {
+      "en" : "Ontology for incidents on medical devices and corrective actions under the MDR(EU 2017/745) /IVDR(EU 2017/746) regulations."
+    },
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC#",
+    "version" : "0.0.3",
+    "description" : {
+      "en" : "This ontology represents high-risk medical devices, their manufacturers, reported incidents, associated risks, and the field safety corrective actions (FSCA) taken by manufacturers to support accurate communication with healthcare entities and regulatory authorities.\nThe aim of the ontology is to provide a detailed and structured representation of medical device incidents, enabling the registration of cases and supporting accurate querying in order to report the corrective actions taken and associated risks to healthcare entities and regulatory authorities."
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0/.",
+        "type" : "iri"
+      } ],
+      "createdWith" : [ {
+        "identifier" : "createdWith",
+        "language" : "undefined",
+        "value" : "https://chowlk.linkeddata.es/",
+        "type" : "iri"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "0.0.3",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "Ontology for incidents on medical devices and corrective actions under the MDR(EU 2017/745) /IVDR(EU 2017/746) regulations.",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "62",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "74",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "73",
+    "type" : "owl:Class"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "80",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "81",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "7",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "94",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "72",
+    "type" : "owl:Class"
+  }, {
+    "id" : "46",
+    "type" : "owl:Class"
+  }, {
+    "id" : "50",
+    "type" : "owl:Class"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "131",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "142",
+    "type" : "owl:Class"
+  }, {
+    "id" : "144",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "152",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#InfectionRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.england.nhs.uk/national-infection-prevention-and-control-manual-nipcm-for-england/chapter-1-standard-infection-control-precautions-sicps/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "InfectionRisk",
+      "undefined" : "Infection Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-007",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "InfectionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-007"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-008",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "InfectionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-008"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The risk of infection resulting from exposure to pathogens via inadequately decontaminated, sterilized, or contaminated medical devices or surfaces used in patient care."
+    },
+    "attributes" : [ "external" ],
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "8",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "undefined" : "Active Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-008",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-008"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-007",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-007"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-015",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-015"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-024",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-024"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-013",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-013"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-014",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-014"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-022",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-022"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Any device, the operation of which depends on a source of energy other than that generated by the human body for that purpose, or by gravity, and which acts by changing the density of or converting that energy. Devices intended to transmit energy, substances or other elements between an active device and the patient, without any significant change, shall not be deemed to be active devices.\n\nSoftware shall also be deemed to be an active device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "9",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#Risk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Risk",
+      "undefined" : "Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-012",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "InterferenceRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-013",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "InterferenceRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-013"
+      }
+    } ],
+    "subClasses" : [ "0", "10", "11", "12", "13", "14", "15", "16", "17" ],
+    "comment" : {
+      "undefined" : "Combination of the probability of occurrence of harm and the severity of that harm"
+    },
+    "attributes" : [ "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ImplantableActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/08/08/annex-viii/",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ImplantableDevice",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ActiveDevice",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ImplantableActiveDevice",
+      "undefined" : "Implantable Active Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-004",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ImplantableActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-004"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-001",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ImplantableActiveDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A device that combines both the active device and implantable device.it depends on an external energy source and is intended to remain in the human body after clinical intervention."
+    },
+    "attributes" : [ "external" ],
+    "id" : "20",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/07/10/mdr-article-2-definitions/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "undefined" : "Implantable Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-009",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ImplantableDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-009"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-025",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ImplantableDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-025"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-003",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ImplantableDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-003"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-010",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ImplantableDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-010"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Any device intended to be totally introduced into the human body, or to replace an epithelial surface or the surface of the eye, by clinical intervention, and intended to remain in place after the procedure. A device partially introduced and remaining for at least 30 days is also considered implantable."
+    },
+    "attributes" : [ "external" ],
+    "id" : "23",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "32",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "41",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "43",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#UserNotice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/07/16/mdr-article-89-analysis-of-serious-incidents-and-field-safety-corrective-actions/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "undefined" : "User Notice"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-014",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "UserNotice",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-017",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-014"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-007",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "UserNotice",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-009",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-007"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-009",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "UserNotice",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-011",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-009"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A communication to users or patients providing specific instructions or restrictions about device use, not requiring physical return or modification. Equivalent to a safety advisory or field safety notice limited to instructions."
+    },
+    "attributes" : [ "external" ],
+    "id" : "44",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#Device",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Device",
+      "undefined" : "Device"
+    },
+    "subClasses" : [ "9", "47", "48", "49", "20", "23", "50" ],
+    "comment" : {
+      "undefined" : "Any instrument, apparatus, appliance, software, implant, reagent, material or\nother article intended by the manufacturer to be used, alone or in combination, for human beings for\none or more of the following specific medical purposes:\n• diagnosis, prevention, monitoring, prediction, prognosis, treatment or alleviation of disease,\n• diagnosis, monitoring, treatment, alleviation of, or compensation for, an injury or disability,\n• investigation, replacement or modification of the anatomy or of a physiological or pathological\nprocess or state,\n• providing information by means of in vitro examination of specimens derived from the human body,\nincluding organ, blood and tissue donations,\nand which does not achieve its principal intended action by pharmacological, immunological or metabolic\nmeans, in or on the human body, but which may be assisted in its function by such means. [1.1.]\nThe following products shall also be deemed to be medical devices:\n• devices for the control or support of conception;\n• products specifically intended for the cleaning, disinfection or sterilisation of devices as referred to\nin Article 1(4) and of those referred to in the first paragraph of this point."
+    },
+    "attributes" : [ "external" ],
+    "id" : "6",
+    "superClasses" : [ "46" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#NearMissIncident",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://en.wikipedia.org/wiki/Near_miss",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "undefined" : "Near Miss Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-019",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "NearMissIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-019"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "An unplanned event that has the potential to cause, but does not actually result in human injury, environmental or equipment damage, or an interruption to normal operation."
+    },
+    "attributes" : [ "external" ],
+    "id" : "58",
+    "superClasses" : [ "29" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "31",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "59",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/07/10/mdr-article-2-definitions/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "undefined" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-013",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "SafetyAlert",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-016",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-013"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-004",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "SafetyAlert",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-005",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-004"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-001",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "SafetyAlert",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-001",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A communication sent by the manufacturer to users or customers warning of a risk associated with a device and advising precautions or restrictions on use. In MDR, this takes the form of a Field Safety Notice (FSN)."
+    },
+    "attributes" : [ "external" ],
+    "id" : "62",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "4",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "64",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DiagnosticRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.iso.org/standard/72704.html",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DiagnosticRisk",
+      "undefined" : "Diagnostic Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-016",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "DiagnosticRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-016"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-014",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "DiagnosticRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-014"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-015",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "DiagnosticRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-015"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The risk associated with diagnostic information or diagnostic‑related devices (including imaging systems and IVDs) where incorrect or missing results may lead to delayed, wrong, or missed treatment and harm to the patient."
+    },
+    "attributes" : [ "external" ],
+    "id" : "16",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#InjuryRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://simplerqms.com/iso-14971/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "InjuryRisk",
+      "undefined" : "Injury Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-003",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "InjuryRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-003"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-004",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "InjuryRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-004"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The risk of physical injury (e.g., laceration, fracture, burn, or tissue damage) resulting from device operation, mechanical failure, or interaction with the patient or user."
+    },
+    "attributes" : [ "external" ],
+    "id" : "17",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "68",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "69",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "71",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MaterialRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/07/23/annex-i-general-safety-and-performance-requirements/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MaterialRisk",
+      "undefined" : "Material Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-020",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MaterialRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-020"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-019",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MaterialRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-019"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The risk associated with the chemical, physical, and biological properties of materials used in the device (e.g., toxicity, sensitization, or degradation) that may cause harm to the patient or user."
+    },
+    "attributes" : [ "external" ],
+    "id" : "12",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#SoftwareRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://standards.iteh.ai/catalog/standards/iso/234ba989-06b1-4723-9994-56017497a09d/iso-14971-2019",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SoftwareRisk",
+      "undefined" : "Software Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-010",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "SoftwareRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-010"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Software risk is the risk that defects, errors, or vulnerabilities in software (including Software as a Medical Device and software embedded in medical devices) may cause incorrect or unintended operation, loss of function, data loss, or security breach, leading to harm to the patient, user, or others, or to incorrect clinical decisions."
+    },
+    "attributes" : [ "external" ],
+    "id" : "14",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "undefined" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-009",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-009"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-007",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-007"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-008",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-008"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-012",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-001",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-001"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-013",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-013"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-002",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-010",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-010"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-011",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-011"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-005",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-005"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-006",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-006"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-014",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-014"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-003",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-003"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-015",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-015"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MAN-004",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "labels" : {
+        "IRI-based" : "MAN-004"
+      }
+    } ],
+    "subClasses" : [ "73" ],
+    "comment" : {
+      "undefined" : "Natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trademark;"
+    },
+    "attributes" : [ "external" ],
+    "id" : "25",
+    "superClasses" : [ "72" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC#RequireAction",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RequireAction",
+      "undefined" : "Require Action"
+    },
+    "comment" : {
+      "undefined" : "Subclass created to notify that an action is pending"
+    },
+    "id" : "74",
+    "superClasses" : [ "29" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#CybersecurityRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC4516335/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "CybersecurityRisk",
+      "undefined" : "Cybersecurity Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-018",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "CybersecurityRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-018"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The risk that a medical device or its associated systems may be subject to unauthorized access, data breach, or malicious modification that could compromise device function, patient data, or safety."
+    },
+    "attributes" : [ "external" ],
+    "id" : "10",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ContaminationRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.sps.nhs.uk/articles/understanding-contamination-control-in-pharmacy-aseptic-services/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ContaminationRisk",
+      "undefined" : "Contamination Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-017",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "ContaminationRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-017"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The undesired introduction of microbiological impurities (e.g., pathogens, pyrogens) or foreign particle matter into/onto a medical product with the potential to adversely impact patient safety or product quality. Adapted from contamination‑control practice in medical/sterile‑device contexts."
+    },
+    "attributes" : [ "external" ],
+    "id" : "13",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ManufacturerWithSeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ManufacturerWithSeriousIncident",
+      "undefined" : "ManufacturerWithSeriusIncident"
+    },
+    "comment" : {
+      "undefined" : "Subclass created to identify manufacturers classified with serious incidents"
+    },
+    "attributes" : [ "external" ],
+    "id" : "73",
+    "superClasses" : [ "25" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "77",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "78",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RadiationRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/risks-of-medical-radiation",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RadiationRisk",
+      "undefined" : "Radiation Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-011",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "RadiationRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-011"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The risk associated with ionizing radiation emitted by medical devices used for diagnostic or therapeutic purposes, where exposure may lead to tissue damage, deterministic effects (e.g., skin burns or cataracts), or an increased probability of cancer if not controlled within safety limits and ALARA principles"
+    },
+    "attributes" : [ "external" ],
+    "id" : "15",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "80",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "81",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "82",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "83",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "84",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "85",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "7",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "88",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "92",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "53",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "93",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "94",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "76",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "95",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#MalfunctionRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.lifechanginginnovation.org/medtech-facts/fda-fact-sheet-medical-device-reporting.html",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MalfunctionRisk",
+      "undefined" : "Malfunction Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-005",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MalfunctionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-005"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-006",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MalfunctionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-006"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-001",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MalfunctionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-001"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-002",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MalfunctionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#RSK-009",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "risk_type" : [ {
+          "identifier" : "risk_type",
+          "language" : "undefined",
+          "value" : "MalfunctionRisk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "RSK-009"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "The failure of a device to meet its performance specifications or to perform as intended.  A malfunction is considered to be a reportable event when it is likely to cause or contribute to a death or serious injury if it were to occur. By definition, a malfunction does not involve a patient injury."
+    },
+    "attributes" : [ "external" ],
+    "id" : "11",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#SingleUseDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/07/10/mdr-article-2-definitions/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SingleUseDevice",
+      "undefined" : "Single Use Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-006",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "SingleUseDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-006"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A device that is intended to be used on one individual during a single procedure"
+    },
+    "attributes" : [ "external" ],
+    "id" : "47",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "https://schema.org/Organization",
+    "baseIri" : "https://schema.org",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://schema.org/Organization",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Organization",
+      "undefined" : "Organization"
+    },
+    "subClasses" : [ "25" ],
+    "comment" : {
+      "undefined" : "An organization such as a school, NGO, corporation, club, etc."
+    },
+    "attributes" : [ "external" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://schema.org/MedicalDevice",
+    "baseIri" : "https://schema.org",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://schema.org/MedicalDevice",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MedicalDevice",
+      "undefined" : "MedicalDevice"
+    },
+    "subClasses" : [ "6" ],
+    "comment" : {
+      "undefined" : "Any object used in a medical capacity, such as to diagnose or treat a patient."
+    },
+    "attributes" : [ "external" ],
+    "id" : "46"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://de-mdr-ivdr.tuvsud.com/Article-2-Definitions-IVDR.html",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "undefined" : "In Vitro Diagnostic Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-019",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "InVitroDiagnosticDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-019"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-017",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "InVitroDiagnosticDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-017"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-018",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "InVitroDiagnosticDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-018"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-016",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "InVitroDiagnosticDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-016"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-020",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "InVitroDiagnosticDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-020"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Any medical device which is a reagent, reagent product, calibrator, control material, kit, instrument, apparatus, piece of equipment, software or system intended by the manufacturer to be used in vitro for the examination of specimens derived from the human body, to provide information on physiological or pathological processes, diseases, predispositions, or treatment responses."
+    },
+    "attributes" : [ "external" ],
+    "id" : "50",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "125",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "55",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "104",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "131",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "22",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "57",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#SelfTestDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://de-mdr-ivdr.tuvsud.com/Article-2-Definitions-IVDR.html",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SelfTestDevice",
+      "undefined" : "Self Test Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-021",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "SelfTestDevice",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-021"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Any device intended by the manufacturer to be used by lay persons, including devices used for testing services offered to lay persons by means of information society services."
+    },
+    "attributes" : [ "external" ],
+    "id" : "48",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#Recall",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Recall",
+      "undefined" : "Recall"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-002",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "Recall",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-002",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-010",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "Recall",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-012",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-010"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-012",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "Recall",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-015",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-006",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "Recall",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-008",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-006"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-008",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "Recall",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-010",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-008"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Any measure aimed at achieving the return of a device that has already been made available to the end user."
+    },
+    "attributes" : [ "external" ],
+    "id" : "142",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "undefined" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-011",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-011"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-010",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-010"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-013",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-013"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-002",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-012",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-001",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-001"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-020",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-020"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-008",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-008"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-018",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-018"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-007",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-007"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-009",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-009"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-004",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-004"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-015",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-015"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-014",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-014"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-003",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-003"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-017",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-017"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-006",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-006"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-005",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-005"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-016",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "incident_type" : [ {
+          "identifier" : "incident_type",
+          "language" : "undefined",
+          "value" : "SeriousIncident",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "INC-016"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Any incident that directly or indirectly led, might have led or might lead to any of the following:\n\n(a) the death of a patient, user or other person,\n\n(b) the temporary or permanent serious deterioration of a patient's, user's or other person's state of health,\n\n(c) a serious public health threat."
+    },
+    "attributes" : [ "external" ],
+    "id" : "144",
+    "superClasses" : [ "29" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#ActiveImplant",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/08/08/annex-viii/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ActiveImplant",
+      "undefined" : "Active Implant"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-005",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveImplant",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-005"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-002",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveImplant",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-011",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveImplant",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-011"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-012",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveImplant",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#DEV-023",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "device_type" : [ {
+          "identifier" : "device_type",
+          "language" : "undefined",
+          "value" : "ActiveImplant",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DEV-023"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A device that depends on an external energy source."
+    },
+    "attributes" : [ "external" ],
+    "id" : "49",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#Incident",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Incident",
+      "undefined" : "Incident"
+    },
+    "subClasses" : [ "144", "74", "58" ],
+    "comment" : {
+      "undefined" : "Any malfunction or deterioration in the characteristics or performance of a device made available on the market, including use-error due to ergonomic features, as well as any inadequacy in the information supplied by the manufacturer and any undesirable side-effect."
+    },
+    "attributes" : [ "external" ],
+    "id" : "29"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#InSituCorrection",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://www.medical-device-regulation.eu/2019/07/16/mdr-article-89-analysis-of-serious-incidents-and-field-safety-corrective-actions/",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "undefined" : "In Situ Correction"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-003",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "InSituCorrection",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-003",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-003"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-015",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "InSituCorrection",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-018",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-015"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-005",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "InSituCorrection",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-007",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-005"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#FSCA-011",
+      "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+      "annotations" : {
+        "action_type" : [ {
+          "identifier" : "action_type",
+          "language" : "undefined",
+          "value" : "InSituCorrection",
+          "type" : "label"
+        } ],
+        "hasIncident" : [ {
+          "identifier" : "hasIncident",
+          "language" : "undefined",
+          "value" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#INC-014",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-011"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A type of Field Safety Corrective Action (FSCA) where the device is fixed at its current location (e.g., a software update or a physical part replacement) rather than being returned."
+    },
+    "attributes" : [ "external" ],
+    "id" : "152",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#Action",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L:2017:117:FULL",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Action",
+      "undefined" : "Action"
+    },
+    "subClasses" : [ "152", "62", "142", "44" ],
+    "comment" : {
+      "undefined" : "Corrective action taken by a manufacturer for technical or medical reasons to prevent or reduce the risk of a serious incident in relation to a device made available on the market."
+    },
+    "attributes" : [ "external" ],
+    "id" : "3"
+  } ],
+  "property" : [ {
+    "id" : "2",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "5",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "18",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "21",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "24",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "26",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "28",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "30",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "36",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "51",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "52",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "54",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "56",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "63",
+    "type" : "owl:allValuesFrom"
+  }, {
+    "id" : "65",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "66",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "67",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "70",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "75",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "79",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "87",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "90",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "98",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "99",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "100",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "101",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "103",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "107",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "108",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "111",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "112",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "113",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "114",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "116",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "117",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "118",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "119",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "120",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "121",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "122",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "123",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "124",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "126",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "127",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "129",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "130",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "132",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "133",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "134",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "135",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "136",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "137",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "138",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "139",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "140",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "141",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "143",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "145",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "146",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "147",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "148",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "149",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "150",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "151",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "153",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "154",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "155",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "156",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "157",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "158",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "159",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "160",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "161",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "162",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "163",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "164",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "165",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "166",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "167",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "168",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#action_description",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "action_description",
+      "undefined" : "action_description"
+    },
+    "minCardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Explanation of the corrective action."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#is_implantable",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "is_implantable",
+      "undefined" : "is_implantable"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Boolean value indicating whether the device is intended to be implanted."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "5"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#udi_di",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "udi_di",
+      "undefined" : "udi_di"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Unique Device Identifier–Device Identifier used to identify a device model."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "18"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#scope",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "scope",
+      "undefined" : "scope"
+    },
+    "minCardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Scope of the corrective action, for example affected devices."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "21"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#manufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "manufacturedBy",
+      "undefined" : "manufactured by"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Object relation linking a device to the manufacturer responsible for placing it on the market."
+    },
+    "attributes" : [ "functional", "external", "object" ],
+    "id" : "24"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#device_name",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "device_name",
+      "undefined" : "device_name"
+    },
+    "minCardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Commercial device name."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "26"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#eudamed_incident_ref",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "eudamed_incident_ref",
+      "undefined" : "eudamed_incident_ref"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "incident context\tReference used to track the incident in EUDAMED or an equivalent reporting system."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "28"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#authorization_number",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "authorization_number",
+      "undefined" : "authorization_number"
+    },
+    "cardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Regulatory authorization or registration reference assigned to the manufacturer."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "30"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#is_active",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "is_active",
+      "undefined" : "is_active"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Boolean value indicating whether the device is active in the regulatory sense."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "34"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#patient_sex",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "37",
+    "label" : {
+      "IRI-based" : "patient_sex",
+      "undefined" : "patient_sex"
+    },
+    "maxCardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Sex of the affected patient."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "36"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#devices_affected",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "devices_affected",
+      "undefined" : "devices_affected"
+    },
+    "cardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Quantity of devices affected."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "51"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#intended_purpose",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "53",
+    "label" : {
+      "IRI-based" : "intended_purpose",
+      "undefined" : "intended_purpose"
+    },
+    "minCardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Intended medical use stated by the manufacturer."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "52"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#severity",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "severity",
+      "undefined" : "severity"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Seriousness level of the risk."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#risk_name",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "57",
+    "label" : {
+      "IRI-based" : "risk_name",
+      "undefined" : "risk_name"
+    },
+    "minCardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Short descriptive name for the risk."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "56"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#hasRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "undefined" : "has risk"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relates a device or incident to an identified risk, following the risk management process defined in ISO 14971 and EU MDR post-market surveillance requirements"
+    },
+    "attributes" : [ "external", "someValues", "object" ],
+    "id" : "61"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#hasAction",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "hasAction",
+      "undefined" : "has action"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relation connecting an incident with the corrective action implemented in response."
+    },
+    "attributes" : [ "allValues", "external", "object" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#manufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "manufacturedBy",
+      "undefined" : "manufactured by"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Object relation linking a device to the manufacturer responsible for placing it on the market."
+    },
+    "attributes" : [ "functional", "external", "someValues", "object" ],
+    "id" : "65"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#hasDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "undefined" : "has device"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relation connecting an incident with the device involved in the event"
+    },
+    "attributes" : [ "external", "someValues", "object" ],
+    "id" : "66"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#reportedBy",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "reportedBy",
+      "undefined" : "reported by"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relates an incident to the manufacturer responsible for reporting it to the competent authority, as required by EU MDR 2017/745"
+    },
+    "attributes" : [ "external", "someValues", "object" ],
+    "id" : "67"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#corrective_action_taken",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "corrective_action_taken",
+      "undefined" : "corrective_action_taken"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Boolean value to indicate if there is an action assigned to the incident."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "70"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#imdrf_code",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "76",
+    "label" : {
+      "IRI-based" : "imdrf_code",
+      "undefined" : "imdrf_code"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Standardized code of the International Medical Device Regulators Forum (IMDRF) used to classify the risk or event."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "75"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#probability",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "80",
+    "label" : {
+      "IRI-based" : "probability",
+      "undefined" : "probability"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Probability of occurrence or recurrence of the risk."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "79"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#incident_id",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "88",
+    "label" : {
+      "IRI-based" : "incident_id",
+      "undefined" : "incident_id"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Unique identifier of the incident instance."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "87"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#risk_category",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "71",
+    "label" : {
+      "IRI-based" : "risk_category",
+      "undefined" : "risk_category"
+    },
+    "minCardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Higher-level grouping of the risk, such as device failure or patient harm."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#manufacturer_country",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "82",
+    "label" : {
+      "IRI-based" : "manufacturer_country",
+      "undefined" : "manufacturer_country"
+    },
+    "cardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Country where the manufacturer is established."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "90"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#action_date",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "action_date",
+      "undefined" : "action_date"
+    },
+    "cardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Starting date of the action"
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#contact_email",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "contact_email",
+      "undefined" : "contact_email"
+    },
+    "cardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Manufacturer contact email address for regulatory communication."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "96"
+  }, {
+    "range" : "6",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "97"
+  }, {
+    "range" : "6",
+    "domain" : "48",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "98"
+  }, {
+    "range" : "6",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "99"
+  }, {
+    "range" : "6",
+    "domain" : "20",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "100"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#eudamed_srn",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "94",
+    "label" : {
+      "IRI-based" : "eudamed_srn",
+      "undefined" : "eudamed_srn"
+    },
+    "cardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Single Registration Number used to identify the manufacturer in EUDAMED"
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "101"
+  }, {
+    "range" : "6",
+    "domain" : "47",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "102"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#risk_id",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "risk_id",
+      "undefined" : "risk_id"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Unique identifier of the risk concept."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "103"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#outcome",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "83",
+    "label" : {
+      "IRI-based" : "outcome",
+      "undefined" : "outcome"
+    },
+    "minCardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Outcome or consequence observed after the incident."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "105"
+  }, {
+    "range" : "6",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "106"
+  }, {
+    "range" : "1",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#hasAction",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "hasAction",
+      "undefined" : "has action"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relation connecting an incident with the corrective action implemented in response."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "108"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#fsca_id",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "95",
+    "label" : {
+      "IRI-based" : "fsca_id",
+      "undefined" : "fsca_id"
+    },
+    "cardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Unique identifier of the field safety corrective action."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "109"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#manufacturer_name",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "84",
+    "label" : {
+      "IRI-based" : "manufacturer_name",
+      "undefined" : "manufacturer_name"
+    },
+    "minCardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Legal name of the manufacturer."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "110"
+  }, {
+    "range" : "1",
+    "domain" : "14",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "111"
+  }, {
+    "range" : "1",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "112"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#affected_device_type",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "59",
+    "label" : {
+      "IRI-based" : "affected_device_type",
+      "undefined" : "affected_device_type"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Device type associated to the risk"
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "113"
+  }, {
+    "range" : "1",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "114"
+  }, {
+    "range" : "1",
+    "domain" : "15",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "115"
+  }, {
+    "range" : "1",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "116"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#patient_age",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "77",
+    "label" : {
+      "IRI-based" : "patient_age",
+      "undefined" : "patient_age"
+    },
+    "maxCardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Age of the affected patient at the time of the incident."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "117"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "118"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#country_reported",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "39",
+    "label" : {
+      "IRI-based" : "country_reported",
+      "undefined" : "country_reported"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Country where the incident was reported."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "119"
+  }, {
+    "range" : "1",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "120"
+  }, {
+    "range" : "1",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "121"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#device_id",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "device_id",
+      "undefined" : "device_id"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Unique identifier of the device instance."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "122"
+  }, {
+    "iri" : "http://schema.org/hasMedicalDevices",
+    "baseIri" : "http://schema.org",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "hasMedicalDevices",
+      "undefined" : "has Medical Devices"
+    },
+    "domain" : "46",
+    "comment" : {
+      "undefined" : "Relates to a devices included in medical devices"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "123"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#status",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "125",
+    "label" : {
+      "IRI-based" : "status",
+      "undefined" : "status"
+    },
+    "cardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Current state of the action (open or closed)."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "124"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#closure_date",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "closure_date",
+      "undefined" : "closure_date"
+    },
+    "maxCardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Closing date for the corrective action."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "126"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#eudamed_fsca_ref",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "eudamed_fsca_ref",
+      "undefined" : "eudamed_fsca_ref"
+    },
+    "cardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Reference for the FSCA record in EUDAMED or a related reporting system."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "127"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#regulatory_framework",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "78",
+    "label" : {
+      "IRI-based" : "regulatory_framework",
+      "undefined" : "regulatory_framework"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Applicable regulatory regime (MDR or IVDR)."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "128"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#manufacturer_id",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "manufacturer_id",
+      "undefined" : "manufacturer_id"
+    },
+    "cardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Internal identifier for the manufacturer in the catalogue."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "129"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#reportedBy",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "reportedBy",
+      "undefined" : "reported by"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relates an incident to the manufacturer responsible for reporting it to the competent authority, as required by EU MDR 2017/745"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "130"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#event_date",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "93",
+    "label" : {
+      "IRI-based" : "event_date",
+      "undefined" : "event_date"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Date when the incident occurred."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "132"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#incident_description",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "incident_description",
+      "undefined" : "incident_description"
+    },
+    "minCardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Text description of the incident circumstances and effects."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "133"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#report_date",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "report_date",
+      "undefined" : "report_date"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Date when the incident was reported."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "134"
+  }, {
+    "range" : "25",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "135"
+  }, {
+    "range" : "1",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "136"
+  }, {
+    "range" : "29",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "137"
+  }, {
+    "range" : "25",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "138"
+  }, {
+    "range" : "1",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "139"
+  }, {
+    "range" : "25",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "140"
+  }, {
+    "range" : "1",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "141"
+  }, {
+    "range" : "1",
+    "domain" : "25",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "143"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#hasRisk",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "undefined" : "has risk"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relates a device or incident to an identified risk, following the risk management process defined in ISO 14971 and EU MDR post-market surveillance requirements"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "145"
+  }, {
+    "range" : "6",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "146"
+  }, {
+    "range" : "29",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "147"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#risk_description",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "131",
+    "label" : {
+      "IRI-based" : "risk_description",
+      "undefined" : "risk_description"
+    },
+    "minCardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Text description of the risk scenario."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "148"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#countries_affected",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "countries_affected",
+      "undefined" : "countries_affected"
+    },
+    "minCardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Countries affected by the corrective action."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "149"
+  }, {
+    "range" : "3",
+    "domain" : "62",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "150"
+  }, {
+    "range" : "3",
+    "domain" : "152",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "151"
+  }, {
+    "range" : "3",
+    "domain" : "44",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "153"
+  }, {
+    "range" : "3",
+    "domain" : "142",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "154"
+  }, {
+    "range" : "29",
+    "domain" : "58",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "155"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#is_reusable",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "85",
+    "label" : {
+      "IRI-based" : "is_reusable",
+      "undefined" : "is_reusable"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Boolean value indicating whether the device is intended for repeated use."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "156"
+  }, {
+    "range" : "29",
+    "domain" : "74",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "157"
+  }, {
+    "iri" : "http://schema.org/hasManufacturer",
+    "baseIri" : "http://schema.org",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "undefined" : "has Manufacturer"
+    },
+    "domain" : "72",
+    "comment" : {
+      "undefined" : "Relates to the entities that belong to an Organization"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "158"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#competent_authority",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "competent_authority",
+      "undefined" : "competent_authority"
+    },
+    "minCardinality" : "1",
+    "domain" : "25",
+    "comment" : {
+      "undefined" : "Authority responsible for regulatory supervision in the relevant jurisdiction."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "159"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#risk_class",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "69",
+    "label" : {
+      "IRI-based" : "risk_class",
+      "undefined" : "risk_class"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Regulatory class of the device under MDR or IVDR."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "160"
+  }, {
+    "range" : "29",
+    "domain" : "144",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "161"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#is_ivd",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "86",
+    "label" : {
+      "IRI-based" : "is_ivd",
+      "undefined" : "is_ivd"
+    },
+    "cardinality" : "1",
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Boolean value indicating whether the device is an in vitro diagnostic device."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "162"
+  }, {
+    "range" : "25",
+    "domain" : "73",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "163"
+  }, {
+    "range" : "6",
+    "domain" : "50",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "164"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#hasDevice",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "undefined" : "has device"
+    },
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Relation connecting an incident with the device involved in the event"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "165"
+  }, {
+    "range" : "46",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "166"
+  }, {
+    "iri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns#detection_date",
+    "baseIri" : "http://www.semanticweb.org/ggomez/ontologies/2026/4/OntologiaUOC/ns",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "detection_date",
+      "undefined" : "detection_date"
+    },
+    "cardinality" : "1",
+    "domain" : "29",
+    "comment" : {
+      "undefined" : "Date when the incident was detected."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "167"
+  }, {
+    "range" : "72",
+    "domain" : "25",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "168"
+  } ]
+}
